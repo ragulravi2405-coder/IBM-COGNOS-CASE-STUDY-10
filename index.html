@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ThreadCraft Analytics</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="loginPage" class="center">
+    <div class="card">
+        <h2>📊 ThreadCraft Analytics</h2>
+        <p>Login to continue</p>
+
+        <input type="text" id="user" placeholder="Email">
+        <input type="password" id="pass" placeholder="Password">
+
+        <button onclick="login()">Login</button>
+        <p id="error"></p>
+
+        <small>Demo: admin / 1234</small>
+    </div>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard" class="hidden">
+
+    <!-- NAVBAR -->
+    <nav>
+        <h2>📈 ThreadCraft Dashboard</h2>
+        <button onclick="logout()">Logout</button>
+    </nav>
+
+    <!-- KPI -->
+    <div class="kpi-container">
+        <div class="kpi">Units Produced<br><span>12000</span></div>
+        <div class="kpi">Efficiency %<br><span>88%</span></div>
+        <div class="kpi">Waste %<br><span>12%</span></div>
+        <div class="kpi">Fulfillment<br><span>92%</span></div>
+    </div>
+
+    <!-- CHARTS -->
+    <div class="card-section">
+        <h3>📊 Analytics Charts</h3>
+
+        <div class="chart-box">
+            <canvas id="barChart"></canvas>
+        </div>
+
+        <div class="chart-box">
+            <canvas id="pieChart"></canvas>
+        </div>
+    </div>
+
+
+    <!-- PDF BUTTONS -->
+    <div class="card-section">
+        <h3>📄 Project Report</h3>
+
+        <div class="btn-group">
+            <a href="IBM CASE STUDY - 10.pdf" target="_blank">📄 View PDF</a>
+            <a href="IBM CASE STUDY - 10.pdf" download>⬇ Download PDF</a>
+        </div>
+    </div>
+
+    <!-- PDF VIEW -->
+    <div class="card-section">
+        <h3>📘 Embedded Report</h3>
+        <iframe src="IBM CASE STUDY - 10.pdf"></iframe>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

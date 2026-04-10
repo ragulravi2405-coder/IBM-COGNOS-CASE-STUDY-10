@@ -1,0 +1,97 @@
+body {
+    margin:0;
+    font-family:'Segoe UI';
+    background: linear-gradient(135deg,#667eea,#764ba2);
+}
+
+/* LOGIN */
+.center {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.card {
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    width:300px;
+}
+
+input {
+    width:90%;
+    padding:10px;
+    margin:10px 0;
+}
+
+button {
+    padding:10px;
+    width:100%;
+    background:#667eea;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+.hidden {
+    display:none;
+}
+
+/* NAVBAR */
+nav {
+    background:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+}
+
+/* KPI */
+.kpi-container {
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+    margin:20px;
+}
+
+.kpi {
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    width:200px;
+    margin:10px;
+    text-align:center;
+}
+
+/* SECTIONS */
+.card-section {
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+}
+
+/* CHART */
+.chart-box {
+    width:100%;
+    max-width:600px;
+    margin:20px auto;
+}
+
+/* BUTTONS */
+.btn-group a {
+    text-decoration:none;
+    padding:10px 15px;
+    background:#667eea;
+    color:white;
+    margin-right:10px;
+    border-radius:5px;
+}
+
+/* IFRAME */
+iframe {
+    width:100%;
+    height:400px;
+    margin-top:10px;
+}
